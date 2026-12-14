@@ -521,7 +521,9 @@ main {
 }
 /* .data-table은 .prose 안에서도 자기 모양(아래 선만)을 지킨다.
    위의 .prose th/td가 CSS에서 더 뒤에 있어 그냥 두면 격자 표로 덮인다. */
+/* 흰 배경 캡처가 본문 배경과 섞이지 않게 테두리를 둔다 */
 .prose img {
+  border: 1px solid var(--border);
   border-radius: var(--radius-sm);
 }
 
